@@ -1,6 +1,9 @@
 ### Activate Token Says (World)
 Useful for situations where you want to quickly toggle Token Says on or off without a full session reload.
 
+*** Separator (World)
+Define a delimiter that is used to build multi lists in some Token Says form fields.
+
 ### Display Button in Token Form Header
 By default, a 'Says' button is added to the header of both the token form and the prototype token form. This button gives you quick access to add and edit Token Says sayings. The button will launch the Config Token Sayings form and will be filtered to the current token's alias (though filter can be removed). With this setting you can alter the default button to remove the label and only include the icon (to save space) or to remove it completely.
 
