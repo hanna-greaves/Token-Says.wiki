@@ -1,1 +1,1 @@
-Welcome to the Token-Says wiki!
+[Module Settings](../Game-Module-Settings)
