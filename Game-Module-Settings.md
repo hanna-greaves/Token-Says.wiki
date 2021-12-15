@@ -9,6 +9,7 @@ By default, a 'Says' button is added to the header of both the token form and th
 
 ### Suppress Tokens Says on Private GM Rolls (World)
 When roll mode is set to Private GM Roll, the Token Says audio, chat message and chat bubble will be suppressed.
+* note that with MidiQol, if you have 'Auto check if attack hits target' setting = 'Check - only GM sees', this will be read by Token Says as a GM Roll. This means that attack and damage rolls will not generate a saying if you have this setting configured this way and 'Suppress Tokens Says on Private GM Rolls' enabled.
 
 ### Suppress Token Says Chat Bubbles (Client)
 By default a chat bubble is generated each time a Token Says saying is hit. Here you can prevent it on audio based sayings, rollable table based sayings, or all sayings that your actions trigger.
