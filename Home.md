@@ -1,1 +1,1 @@
-[Module Settings](../Game-Module-Settings)
+[Module Settings](../wiki/Game-Module-Settings)
