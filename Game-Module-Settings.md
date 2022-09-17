@@ -17,6 +17,9 @@ When roll mode is set to Private GM Roll, the Token Says audio, chat message and
 ### Suppress Token Says Chat Bubbles (Client)
 By default a chat bubble is generated each time a Token Says saying is hit. Here you can prevent it on audio based sayings, rollable table based sayings, or all sayings that your actions trigger.
 
+### Pan to Token Speaker (World)
+Allows GM to prevent Token Says sayings from panning to speaker when a chat bubble is invoked. This overrides any Foundry setting that would cause a chat bubble to pan to speaker.
+
 ### Suppress Token Says Chat Message (Client)
 By default a chat message is generated each time a Token Says saying is hit. Here you can prevent it on audio based sayings, rollable table based sayings, or all sayings that your actions trigger.
 
